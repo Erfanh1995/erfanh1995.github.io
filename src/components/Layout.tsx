@@ -35,7 +35,6 @@ import VolunteerActivismIcon from '@mui/icons-material/VolunteerActivism';
 import PaletteIcon from '@mui/icons-material/Palette';
 import LinkedInIcon from '@mui/icons-material/LinkedIn';
 import GitHubIcon from '@mui/icons-material/GitHub';
-import DownloadIcon from '@mui/icons-material/Download';
 import DescriptionIcon from '@mui/icons-material/Description';
 import SchoolIcon2 from '@mui/icons-material/School';
 import ScienceIcon from '@mui/icons-material/Science';
@@ -192,12 +191,6 @@ const Layout: React.FC<Props> = ({ children }) => {
     },
     {
       icon: <DescriptionIcon />,
-      tooltip: 'Download Resume',
-      href: process.env.PUBLIC_URL + '/Erfan_Resume.pdf',
-      color: '#FF9800',
-    },
-    {
-      icon: <DownloadIcon />,
       tooltip: 'Download CV',
       href: process.env.PUBLIC_URL + '/Erfan_CV.pdf',
       color: '#4CAF50',

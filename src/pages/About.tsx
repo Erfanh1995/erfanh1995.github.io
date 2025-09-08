@@ -12,6 +12,7 @@ import GitHubIcon from '@mui/icons-material/GitHub';
 import LinkedInIcon from '@mui/icons-material/LinkedIn';
 import SchoolIcon2 from '@mui/icons-material/School';
 import EmailIcon from '@mui/icons-material/Email';
+import MenuBookIcon from '@mui/icons-material/MenuBook';
 
 const About: React.FC = () => {
   const interests = [
@@ -65,9 +66,10 @@ const About: React.FC = () => {
               </Typography>
               <Box sx={{ display: 'flex', gap: 2, justifyContent: 'center', mt: 2 }}>
                 {[
-                  { icon: <GitHubIcon />, url: 'https://github.com/Erfanh1995' },
                   { icon: <LinkedInIcon />, url: 'https://linkedin.com/in/Erfanh1995' },
+                  { icon: <GitHubIcon />, url: 'https://github.com/Erfanh1995' },
                   { icon: <SchoolIcon2 />, url: 'https://scholar.google.com/citations?user=IJ96xKgAAAAJ&hl=en' },
+                  { icon: <MenuBookIcon />, url: 'https://dblp.org/pid/278/9268.html' },
                   { icon: <EmailIcon />, url: 'mailto:me@erfanhosseini.com' },
                 ].map((link, index) => (
                   <Link
