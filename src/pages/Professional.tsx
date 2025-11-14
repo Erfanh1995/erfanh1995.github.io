@@ -14,7 +14,7 @@ const Professional: React.FC = () => {
       title: 'Postdoctoral Fellow',
       company: 'The Murphy Institute, Tulane University',
       period: 'Aug 2025 - Present',
-      description: 'Working on the intersection of computer science and social justice, criminal law and public policy.',
+      description: 'Authored 50+ technical requirements for a data analysis toolkit designed to analyze 100,000+ cases from 15 years of court data, identifying key determinants of judicial outcomes.',
       image: '/murphy.png',
       location: 'New Orleans, LA, USA',
       tags: ['Research', 'Technical Writing', 'NLP', 'Artificial Intelligence', 'Machine Learning'],

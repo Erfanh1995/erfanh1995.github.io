@@ -14,11 +14,19 @@ const Publications = () => {
 
   const publicationItems = [
     {
+      title: 'Semantic Anomaly Detection in Human Trajectories: Preserving Behavioral Patterns Through Calendar Representations',
+      authors: 'Erfan Hosseini Sereshgi, Mauryan Uppalapati, Yueyang Liu, Lance Kennedy, Andreas Züfle and Carola Wenk',
+      journal: 'The 2nd ACM SIGSPATIAL International Workshop on Geospatial Anomaly Detection (GeoAnomalies’25)',
+      year: '2025',
+      doi: '10.1145/3764914.3770593',
+      tags: ['Anomaly Detection', 'Vision-Language Models', 'Trajectory Data', 'Movement Analysis'],
+      link: 'https://doi.org/10.1145/3764914.3770593',
+    },
+    {
       title: 'Drawing Reeb Graphs',
       authors: 'Erin Chambers, Brittany Terese Fasy, Erfan Hosseini Sereshgi, Maarten Löffler',
       journal: 'The 36th International Workshop on Combinatorial Algorithms (IWOCA 2025)',
       year: '2025',
-      //description: 'Research on efficient neural network architectures suitable for deployment on resource-constrained edge devices.',
       doi: '10.1007/978-3-031-98740-3_5',
       tags: ['Computational Geometry', 'Graph Drawing', 'Crossing Number'],
       link: 'https://doi.org/10.1007/978-3-031-98740-3_5',
