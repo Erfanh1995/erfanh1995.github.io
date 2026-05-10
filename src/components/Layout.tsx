@@ -104,7 +104,7 @@ const Layout: React.FC<Props> = ({ children }) => {
       path: '/non-profit', 
       icon: <VolunteerActivismIcon />,
       color: '#00BCD4', // Cyan
-      tooltip: 'My non-profit work and community involvement',
+      tooltip: 'My volunteer work and community involvement',
     },
     { 
       label: 'Artworks', 

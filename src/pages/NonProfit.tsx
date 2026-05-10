@@ -54,7 +54,7 @@ const NonProfit: React.FC = () => {
           mb: 4,
         }}
       >
-        Non-Profit Work
+        Volunteer Work
       </Typography>
       <Box sx={{ display: 'flex', flexDirection: 'column', gap: 3 }}>
         {nonProfitItems.map((item, index) => (

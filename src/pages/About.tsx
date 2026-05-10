@@ -107,7 +107,7 @@ const About: React.FC = () => {
                 Biography
               </Typography>
               <Typography variant="body1" paragraph>
-              Highly motivated and results-oriented software developer with a deep passion for research-intensive software engineering and data analysis in navigation, pattern recognition and anomaly detection. Demonstrated ability to conduct impactful research, develop scalable algorithms, and implement efficient software solutions in C++, Java and Python. Strong publication record in leading computer science venues and extensive experience in mentoring. Specialized in shape/graph comparison methods and spatial data analysis.             </Typography>
+              Erfan Hosseini is a postdoctoral fellow at The Murphy Institute and the Department of Computer Science at Tulane University. His research interests include algorithms, computational geometry, spatial data analysis and artificial intelligence. He received his PhD in Computer Science from Tulane University in 2025 and his BSc in Computer Science from Amirkabir University of Technology in 2018. He has published multiple papers in top-tier conferences and journals including Computers and Geosciences, WADS, ACM TSAS and ACM SIGSPATIAL. </Typography>
               <Typography variant="h6" gutterBottom sx={{ mt: 3 }}>
                 Research Interests
               </Typography>
