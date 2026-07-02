@@ -15,12 +15,36 @@ const Home: React.FC = () => {
 
   const newsItems = [
     {
+      title: 'My Presentation at TRICS 2026',
+      date: 'April 15, 2026',
+      description: 'I successfully presented my research on "Visualization Dashboard for Criminal Court Data" at Tulane Research, Innovation, & Creativity Summit (TRICS) 2026.',
+      image: '/trics2026.jpg',
+      link: 'https://event.fourwaves.com/trics2026/abstracts/3e5900b1-6f4b-4365-8792-0f31f4c75cb4',
+      tags: ['Poster Presentation', 'Research'],
+    },
+    {
+      title: 'Joining the Murphy Institute as a Postdoctoral Researcher',
+      date: 'August 22, 2025',
+      description: 'I joined the Murphy Institute Center for Public Policy Research as a Postdoctoral Researcher in Computer Science.',
+      image: '/cppr.png',
+      link: 'https://murphy.tulane.edu/centers/cppr/people',
+      tags: ['New Role', 'Law Informatics', 'Artificial Intelligence', 'Research'],
+    },
+    {
       title: 'Graduation from Tulane University',
       date: 'May 17, 2025',
       description: 'I successfully graduated from Tulane University with my PhD in Computer Science. This marks the culmination of my research journey in spatial algorithms and computational geometry.',
       image: '/graduation.jpeg',
-      link: 'https://www.proquest.com/openview/7dbf1e5be13424ad67d3b060dd4cbf80/',
+      link: 'https://commencement.tulane.edu/2025/livestream#:~:text=Graduate%20Programs%20Recognition%20and%20Hooding%20Ceremony',
       tags: ['Graduation', 'PhD', 'Milestone'],
+    },
+    {
+      title: 'Dissertation Defense',
+      date: 'November 11, 2024',
+      description: 'I successfully defended my PhD dissertation on "Map and Geographic Information Construction, Comparison and Conflation".',
+      image: '/dissertation.jpg',
+      link: 'https://www.proquest.com/openview/7dbf1e5be13424ad67d3b060dd4cbf80/',
+      tags: ['Dissertation Defense', 'PhD', 'Milestone'],
     },
     {
       title: 'Tulane Data Hub Graduate Award',
@@ -127,7 +151,7 @@ const Home: React.FC = () => {
                     },
                   }}
                 >
-                  Read More →
+                  Learn more →
                 </Link>
               </Box>
             </CardContent>
