@@ -30,7 +30,7 @@ const Professional: React.FC = () => {
     },
     {
       title: 'Data Scientist',
-      company: 'Tulane University (LA-CEAL NIH Project)',
+      company: 'The Louisiana Community Engagement Alliance Against COVID-19 Disparities (LA-CEAL)',
       period: 'Jan 2021 - Nov 2021',
       description: 'Collected and labeled social media data of more than 25,000 users using the state-of-the-art NLP and machine learning practices.',
       image: '/la-ceal.jpeg',
