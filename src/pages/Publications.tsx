@@ -14,6 +14,15 @@ const Publications = () => {
 
   const publicationItems = [
     {
+      title: 'From Docket Minutes to Case Trajectories: Building Analysis-Ready Criminal Court Data',
+      authors: 'Erfan Hosseini Sereshgi, Kory Rosen, Jaya Dhariwal, Nicholas Mattei and Aron Culotta',
+      journal: 'The 14th IEEE International Conference on Big Data (BigData 2026)',
+      year: '2026',
+      doi: '',
+      tags: ['Law Informatics', 'Data Management', 'Legal Analytics', "Natural Language Processing", "Visualization"],
+      link: 'https://arxiv.org/pdf/2611.23537',
+    },
+    {
       title: 'When Mobility Data Gets Noisy: The Need for Simulating Realistic Noise Models',
       authors: 'Erfan Hosseini Sereshgi, Lance Kennedy, Yueyang Liu, Mauryan Uppalapati, Andreas Züfle and Carola Wenk',
       journal: 'The 9th ACM SIGSPATIAL International Workshop on GeoSpatial Simulation (GeoSim’26)',
